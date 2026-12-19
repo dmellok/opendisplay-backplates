@@ -46,7 +46,7 @@ Two hollow hex plugs, 81.76 mm apart (40.88 mm on the 4.26" portrait plate), whi
 
 ## Rebuilding from source
 
-The scripts in `source/` write command scripts for [SolidCraft](https://solidcraft.app)'s `solidcraft-cli`. They start from Seeed's rear-shell STEP files, which are not included here. Download the kit 3D files from Seeed and place these two next to the scripts:
+The scripts in `source/` write command scripts for SolidCraft's `solidcraft-cli`. They start from Seeed's rear-shell STEP files, which are not included here. Download the kit 3D files from Seeed and place these two next to the scripts:
 
 - `seeed_7.3_rear_shell_332000205.stp`
 - `seeed_4.26_rear_shell_332000199.stp`
